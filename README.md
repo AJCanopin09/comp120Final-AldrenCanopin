@@ -6,3 +6,5 @@ Practical exam for the final test.
 - Title: Practical Test
 - Course Code: COMP120
 - Course Name: Software Engineering Technology
+
+This is my confidentiality project.
